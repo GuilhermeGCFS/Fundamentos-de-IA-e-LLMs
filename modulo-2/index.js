@@ -122,12 +122,12 @@ const pessoa = { nome: "zé", idade: 28, cor: "verde", localizacao: "Curitiba" }
 const pessoaTensorNormalizada = [
     [
         0.2,    // idade normalizada
-        1,      // cor azul
+        0,      // cor azul
         0,      // cor vermelho
-        0,      // cor verde
-        1,      // localização São Paulo
+        1,      // cor verde
+        0,      // localização São Paulo
         0,      // localização Rio
-        0       // localização Curitiba
+        1       // localização Curitiba
     ]
 ]
 
