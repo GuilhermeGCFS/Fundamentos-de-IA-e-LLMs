@@ -136,4 +136,5 @@ const result = predictions
     .sort((a, b) => b.prob - a.prob)
     .map(p => `${labelsNomes[p.index]}: (${(p.prob * 100).toFixed(2)}%)`)
     .join('\n')
+
 console.log(result)
