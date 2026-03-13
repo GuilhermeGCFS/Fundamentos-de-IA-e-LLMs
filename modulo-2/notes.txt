@@ -1,0 +1,7 @@
+-> caso tenha mais de uma versão do NODEJS instalado:
+    -> nvm alias default 22 (use o comando para definir a versão padrão)
+    -> nvm use 22 (use o comando para definir a versão)
+    -> nvm list (use o comando para listar as versões instaladas)
+    -> nvm ls-remote (use o comando para listar as versões disponíveis)
+    -> nvm install 22 (use o comando para instalar uma versão)
+    -> nvm uninstall 22 (use o comando para desinstalar uma versão)
